@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91平台_91平台官方品牌站_综合数字服务平台</title>
+<meta name="description" content="91平台是面向企业与个人的综合数字服务平台，提供云协作、数据工具、会员成长与安全合规能力，助力高效连接与稳健增长。">
+<meta name="keywords" content="91平台,数字服务平台,云协作,数据工具,品牌官网">
+<meta name="author" content="91平台">
+<meta name="theme-color" content="#1f4e8c">
+<link rel="canonical" href="https://www.91platform.example/">
+<meta property="og:title" content="91平台_91平台官方品牌站_综合数字服务平台">
+<meta property="og:description" content="91平台是面向企业与个人的综合数字服务平台，提供云协作、数据工具、会员成长与安全合规能力。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e8c;
+  --brand-2:#2f7fd1;
+  --brand-3:#7fb4e8;
+  --accent:#e8792a;
+  --ink:#12213a;
+  --ink-2:#3d4f6b;
+  --ink-3:#6b7c96;
+  --line:#d9e2ef;
+  --bg:#f5f8fc;
+  --bg-2:#eaf1fa;
+  --white:#ffffff;
+  --ok:#1d8a63;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,50,90,.09);
+  --shadow-lg:0 16px 44px rgba(22,50,90,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.32;margin:0 0 .6em;color:var(--ink);letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);font-weight:800}
+h2{font-size:clamp(1.3rem,2.6vw,1.85rem);font-weight:750}
+h3{font-size:clamp(1.05rem,1.9vw,1.28rem);font-weight:700}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92%);margin-inline:auto}
+.section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.section-alt{background:linear-gradient(180deg,var(--white),var(--bg-2))}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2)}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:120;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.16rem;color:var(--brand);letter-spacing:.5px;white-space:nowrap}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;letter-spacing:.5px;
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-list a{display:block;padding:.5rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--brand);font-weight:700;font-size:.9rem;
+}
+.nav-toggle:hover{background:var(--bg-2)}
+.header-cta{
+  display:inline-block;background:var(--brand);color:#fff;padding:.58rem 1.05rem;border-radius:10px;
+  font-size:.92rem;font-weight:700;white-space:nowrap;border:1px solid var(--brand);
+}
+.header-cta:hover{background:var(--brand-2);border-color:var(--brand-2);color:#fff;text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(127,180,232,.45),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(232,121,42,.16),transparent 62%),
+    linear-gradient(160deg,#ffffff 0%,#eef4fc 70%,#e6effa 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0}
+.hero h1 span{color:var(--brand-2)}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;padding:0;list-style:none}
+.hero-badges li{background:var(--white);border:1px solid var(--line);color:var(--ink-2);font-size:.83rem;font-weight:600;padding:.32rem .7rem;border-radius:999px;box-shadow:0 2px 6px rgba(22,50,90,.05)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.75rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(31,78,140,.24)}
+.btn-primary:hover{color:#fff;text-decoration:none;box-shadow:0 12px 26px rgba(31,78,140,.3);transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--bg-2);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.7)}
+.hero-stat{
+  position:absolute;right:-6px;bottom:-18px;background:var(--white);border:1px solid var(--line);
+  border-radius:14px;padding:.75rem 1rem;box-shadow:var(--shadow);font-size:.83rem;color:var(--ink-2);
+}
+.hero-stat strong{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+
+/* stats strip */
+.stats-strip{background:var(--brand);color:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0}
+.stat-item{text-align:center;padding:.4rem .3rem}
+.stat-item b{display:block;font-size:clamp(1.25rem,2.6vw,1.8rem);font-weight:800;letter-spacing:.5px}
+.stat-item span{font-size:.85rem;color:rgba(255,255,255,.86)}
+
+/* cards / grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(22,50,90,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card h3{margin-bottom:.45rem}
+.card p:last-child{margin-bottom:0}
+.card-icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;margin-bottom:.85rem;
+  background:linear-gradient(135deg,#e7f0fb,#d3e4f8);color:var(--brand);font-weight:800;font-size:1rem;
+}
+.section-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+
+/* filter tool */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-2);padding:.45rem .95rem;
+  border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .16s ease;
+}
+.filter-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto;min-width:230px;flex:1 1 230px;max-width:330px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.1rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;color:var(--ink);background:var(--white);font-family:inherit;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,209,.18)}
+.search-box .ico{position:absolute;left:.7rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.9rem}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);background:var(--white)}
+.empty-tip.show{display:block}
+
+/* product rows */
+.product-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.product-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.product-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;padding:.2rem .55rem;border-radius:6px;background:#e7f0fb;color:var(--brand);margin-bottom:.6rem}
+.product-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.8rem;color:var(--ink-3);margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-3),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li::before{content:"";position:absolute;left:2px;top:.5rem;width:16px;height:16px;border-radius:50%;background:var(--white);border:3px solid var(--brand-2)}
+.timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--accent);letter-spacing:.05em}
+.timeline h3{font-size:1.03rem;margin:.15rem 0 .3rem}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 2.6rem 1rem 1.15rem;font:inherit;font-weight:700;
+  color:var(--ink);cursor:pointer;position:relative;
+}
+.faq-q:hover{background:var(--bg);color:var(--brand)}
+.faq-q::after{content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--brand-2);font-weight:600;transition:transform .2s ease}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-a p{margin:.2rem 0 1rem;font-size:.94rem}
+.faq-item.open .faq-a{max-height:420px}
+
+/* engagement */
+.engage-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:var(--white);border:1px solid var(--line);
+  border-radius:999px;padding:.48rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .16s ease;font-family:inherit;
+}
+.chip-btn:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-1px)}
+.chip-btn.active{background:#fdece0;border-color:var(--accent);color:#b4520e}
+.chip-btn.saved{background:#e7f0fb;border-color:var(--brand-2);color:var(--brand)}
+.like-count{font-variant-numeric:tabular-nums}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:10px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);z-index:300;transition:opacity .25s ease,transform .25s ease;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* comment */
+.comment-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.9rem}
+.comment-item{border-top:1px solid var(--line);padding-top:.9rem}
+.comment-item:first-child{border-top:0;padding-top:0}
+.comment-head{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:var(--ink-3);margin-bottom:.2rem}
+.avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700;flex:0 0 auto}
+.comment-item p{margin:0;font-size:.93rem}
+
+/* CTA block */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,#2b6cb0 55%,#3d8fd4 100%);
+  color:#fff;border-radius:18px;padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 70%);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);max-width:640px}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn-light{background:#fff;color:var(--brand)}
+.btn-light:hover{color:var(--brand);text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.16)}
+.btn-outline-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}
+.btn-outline-light:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+
+/* footer */
+.site-footer{background:#0e1c30;color:#c4d1e2;padding:clamp(2rem,4vw,3rem) 0 1.3rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#c4d1e2}
+.site-footer a:hover{color:#fff}
+.footer-list{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;font-size:.9rem}
+.footer-brand p{font-size:.9rem;color:#9fb2c8;max-width:320px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa4bd}
+.footer-nav-inline{display:flex;flex-wrap:wrap;gap:.9rem}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:var(--white);color:var(--brand);font-size:1.1rem;font-weight:800;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .22s ease,transform .22s ease;z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--bg-2)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,26,45,.55);display:none;place-items:center;z-index:400;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--white);border-radius:16px;max-width:460px;width:100%;padding:1.6rem;box-shadow:var(--shadow-lg);
+  animation:pop .2s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:.6}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.93rem}
+.modal-close{float:right;background:var(--bg-2);border:0;border-radius:8px;width:30px;height:30px;cursor:pointer;color:var(--ink-2);font-size:1rem}
+.modal-close:hover{background:var(--line)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;max-width:560px}
+  .hero-stat{right:8px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .header-cta{display:none}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;margin-left:0}
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;padding:.6rem .8rem .9rem;gap:.15rem}
+  .nav-list a{padding:.68rem .7rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{max-width:none;margin-left:0}
+  .hero-stat{position:static;margin-top:.9rem;display:inline-block}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .container{width:94%}
+  .header-inner{min-height:60px}
+  .logo{font-size:1.04rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="91平台 首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>91平台</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#services">核心服务</a></li>
+        <li><a href="#solutions">场景方案</a></li>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">立即咨询</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">综合数字服务平台</span>
+        <h1>91平台，让协作、数据与<strong>增长</strong>在同一个平台里顺畅发生</h1>
+        <p class="lead">91平台面向企业与个人用户，整合云端协作、数据工具、会员成长与安全合规能力，以稳定可靠的基础设施和清晰易用的产品体验，帮助团队减少重复沟通、缩短交付周期、让每一次连接都产生真实价值。</p>
+        <ul class="hero-badges">
+          <li>统一工作台</li>
+          <li>多端实时同步</li>
+          <li>数据可追溯</li>
+          <li>安全合规</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看核心服务</a>
+          <a class="btn btn-ghost" href="#solutions">浏览场景方案</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1200&q=80" alt="91平台团队在明亮办公空间中协作讨论数字平台方案" width="1200" height="800" loading="eager" decoding="async">
+        <div class="hero-stat">
+          <strong>7 × 24</strong>
+          服务可用性保障
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-strip" aria-label="91平台关键数据">
+    <div class="container stats-grid">
+      <div class="stat-item"><b>200+</b><span>企业协作团队在平台内运行</span></div>
+      <div class="stat-item"><b>99.9%</b><span>核心服务年度可用性</span></div>
+      <div class="stat-item"><b>12 类</b><span>标准化数据工具组件</span></div>
+      <div class="stat-item"><b>4 层</b><span>账号与权限安全体系</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台概览</span>
+        <h2>关于91平台：一套面向长期协作的数字底座</h2>
+        <p class="lead">91平台不是单点工具的集合，而是围绕“人、事、数据”三条主线构建的一体化服务。用户在一个账号体系内即可完成项目协作、资料沉淀、数据查看与成员成长管理，减少在多个系统之间来回切换的成本。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p>91平台自早期版本起就把“可被日常使用”作为第一原则。界面以任务和资料为中心组织信息，新成员无需长时间培训即可上手；管理者则可以通过清晰的数据视图查看进度、资源分布与风险节点。对于正在扩张的企业团队，这种一致性能够显著降低协作摩擦。</p>
+          <p>在服务边界上，91平台保持开放：既提供开箱即用的标准能力，也允许通过接口与已有系统对接，把平台嵌入现有的业务流程。我们相信，真正的数字平台应当稳定而克制，把复杂留在后台，把清晰交给使用者。</p>
+        </div>
+        <div>
+          <p>面向个人用户，91平台同样提供轻量的使用路径。个人空间、收藏夹与成长记录帮助用户整理灵感与成果，逐步形成可复用的个人资料库。随着使用时间增长，用户在平台内沉淀的结构化内容会越来越有价值。</p>
+          <p>我们更关注长期体验：稳定更新的节奏、透明的服务状态说明、清晰的权限边界，以及可持续演进的产品能力。这些不显眼的基础工作，构成了91平台被持续信任的理由。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">核心服务</span>
+        <h2>91平台的四类核心能力</h2>
+        <p class="lead">围绕协作效率、数据洞察、成员成长与安全治理四个方向，91平台提供可组合、可扩展的标准服务，用户可按团队规模与使用深度逐步启用。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">协</div>
+          <h3>云端协作空间</h3>
+          <p>以项目为单位组织任务、文档与讨论，支持多人实时编辑与版本回溯。任务变更自动留痕，成员可在统一时间线上查看上下文，减少反复确认。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">数</div>
+          <h3>数据工具组件</h3>
+          <p>内置多种数据整理与展示组件，帮助团队把分散记录汇总为可读的图表与看板，支持按角色分配查看范围，让信息在正确的人之间流动。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">成</div>
+          <h3>会员成长体系</h3>
+          <p>通过任务完成度、内容贡献与协作表现形成成长记录，帮助个人了解自身积累，也为团队提供更公平透明的贡献参照。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">安</div>
+          <h3>安全与合规能力</h3>
+          <p>分层账号权限、操作审计、敏感内容提示与数据备份机制协同工作，降低误操作与信息外泄风险，满足团队日常治理需要。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">接</div>
+          <h3>开放接口连接</h3>
+          <p>提供标准接口与回调机制，便于与既有系统对接，把91平台嵌入企业原有流程，避免形成新的信息孤岛。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">服</div>
+          <h3>服务支持体系</h3>
+          <p>文档中心、使用指引与在线响应通道共同构成支持体系，帮助新团队平稳上线，也帮助成熟团队持续优化使用方式。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="solutions">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">场景方案</span>
+        <h2>不同团队如何用91平台解决实际问题</h2>
+        <p class="lead">以下是三类典型使用场景。你可以先按类型筛选，再用关键词搜索，快速定位与自己情况接近的方案说明。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="方案筛选与搜索">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部方案</button>
+        <button class="filter-btn" data-filter="team" aria-pressed="false">团队协作</button>
+        <button class="filter-btn" data-filter="data" aria-pressed="false">数据治理</button>
+        <button class="filter-btn" data-filter="growth" aria-pressed="false">个人成长</button>
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label for="solutionSearch" class="skip-link">搜索方案</label>
+          <input id="solutionSearch" type="search" placeholder="搜索方案关键词，如：看板" autocomplete="off">
+        </div>
+      </div>
+      <div class="grid-3" id="solutionGrid">
+        <article class="card product-card" data-cat="team" data-keywords="项目 协作 任务 文档 看板 团队">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=80" alt="91平台团队协作场景中成员围绕任务看板进行沟通" width="800" height="450" loading="lazy" decoding="async">
+          <div class="product-body">
+            <span class="tag">团队协作</span>
+            <h3>跨部门项目推进方案</h3>
+            <p>把任务拆分、责任人与截止时间统一到同一视图，配合文档沉淀和评论留痕，让跨部门项目在推进过程中始终保持信息对齐。</p>
+            <div class="product-meta"><span>项目看板</span><span>版本留痕</span><span>成员提醒</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="data" data-keywords="数据 看板 指标 报表 治理 分析">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="91平台数据分析看板展示业务指标变化曲线" width="800" height="450" loading="lazy" decoding="async">
+          <div class="product-body">
+            <span class="tag">数据治理</span>
+            <h3>业务指标统一口径方案</h3>
+            <p>将分散在多个表格中的指标汇总到统一看板，明确字段含义与更新频率，减少因口径不一致带来的沟通成本与判断偏差。</p>
+            <div class="product-meta"><span>指标看板</span><span>口径说明</span><span>权限分级</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="growth" data-keywords="成长 记录 收藏 学习 个人 会员">
+          <img src="https://images.unsplash.com/photo-1499750310159-5b1e6e4b0b3e?auto=format&fit=crop&w=800&q=80" alt="个人用户在91平台整理学习笔记与成长记录" width="800" height="450" loading="lazy" decoding="async">
+          <div class="product-body">
+            <span class="tag">个人成长</span>
+            <h3>个人资料库沉淀方案</h3>
+            <p>用收藏、标签与成长记录整理长期积累的内容，让零散笔记逐步形成结构，便于在需要时快速检索与复用。</p>
+            <div class="product-meta"><span>标签整理</span><span>成长记录</span><span>快速检索</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="team" data-keywords="远程 协作 会议 沟通 团队 同步">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="远程团队成员通过91平台同步项目进展" width="800" height="450" loading="lazy" decoding="async">
+          <div class="product-body">
+            <span class="tag">团队协作</span>
+            <h3>远程团队每日同步方案</h3>
+            <p>以异步更新替代高频会议，成员在固定位置记录进展与阻塞项，管理者按时间线集中查看，把会议时间留给真正需要讨论的问题。</p>
+            <div class="product-meta"><span>异步同步</span><span>阻塞登记</span><span>周报汇总</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="data" data-keywords="权限 审计 安全 数据 合规 管理">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="91平台权限与审计设置在安全界面中展示" width="800" height="450" loading="lazy" decoding="async">
+          <div class="product-body">
+            <span class="tag">数据治理</span>
+            <h3>分级权限与审计方案</h3>
+            <p>按角色分配查看与编辑范围，关键操作自动记录，出现异常时可快速回溯。适合对信息边界有明确要求的组织。</p>
+            <div class="product-meta"><span>角色权限</span><span>操作审计</span><span>备份恢复</span></div>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="growth" data-keywords="会员 权益 成长 积分 活跃 个人">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="91平台会员成长体系展示个人贡献记录" width="800" height="450" loading="lazy" decoding="async">
+          <div class="product-body">
+            <span class="tag">个人成长</span>
+            <h3>会员成长与权益方案</h3>
+            <p>把日常使用中的贡献转化为清晰的成长记录，配合阶段性权益，帮助个人看到积累轨迹，也让团队协作更有正向反馈。</p>
+            <div class="product-meta"><span>成长等级</span><span>贡献记录</span><span>阶段权益</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" role="status">没有找到匹配的方案，试试更换筛选类型或搜索词。</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台动态</span>
+        <h2>91平台近期能力更新与观察</h2>
+        <p class="lead">我们以稳定节奏迭代产品，并持续分享关于协作方式与数据使用的实践经验。以下为近期值得关注的变化。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+              <h3>任务视图新增“阻塞登记”字段</h3>
+              <p>团队可以在任务中直接标注阻塞原因与等待对象，汇总视图会自动提示长期未推进的事项，帮助管理者提前介入。</p>
+            </li>
+            <li>
+              <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+              <h3>数据看板支持指标口径说明</h3>
+              <p>每个指标可附加口径与更新频率说明，新成员查看看板时能直接理解数据来源，减少反复询问。</p>
+            </li>
+            <li>
+              <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+              <h3>权限模板完成一轮梳理</h3>
+              <p>常用角色权限模板重新归类，新团队创建空间时可直接套用，降低初期配置成本。</p>
+            </li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>观察：协作工具的价值在于“被持续使用”</h3>
+          <p>不少团队在引入新工具时热情很高，几周后使用频率却明显下降。91平台在服务客户的过程中发现，能否被持续使用，往往取决于三个细节：入口是否足够短、信息结构是否稳定、以及成员是否能从中看到自己的积累。</p>
+          <p>因此，91平台更倾向于克制地增加功能，把精力放在信息层级、响应速度和数据一致性上。当工具不再需要被特别提醒使用时，它才真正成为团队日常的一部分。</p>
+          <p>对于正准备搭建协作体系的团队，我们的建议是先确定少量高频场景，跑通一个完整周期，再逐步扩展。稳定的节奏比功能数量更重要。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="engagement">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">读者互动</span>
+        <h2>你如何看待91平台的使用方式</h2>
+        <p class="lead">欢迎参与轻量互动：点赞、收藏、复制分享链接或展开讨论。你的选择会即时反映在页面上。</p>
+      </div>
+      <div class="engage-bar">
+        <button class="chip-btn" id="likeBtn" aria-pressed="false">👍 认可 <span class="like-count" id="likeCount">128</span></button>
+        <button class="chip-btn" id="saveBtn" aria-pressed="false">☆ 收藏本文</button>
+        <button class="chip-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="chip-btn" id="shareBtn">📤 分享提示</button>
+        <button class="chip-btn" id="commentBtn" aria-expanded="false" aria-controls="commentBox">💬 展开讨论</button>
+      </div>
+      <div class="grid-2">
+        <div class="comment-box" id="commentBox" hidden>
+          <h3>讨论区</h3>
+          <ul class="comment-list">
+            <li class="comment-item">
+              <div class="comment-head"><span class="avatar" aria-hidden="true">林</span><span>林先生 · 项目负责人</span></div>
+              <p>我们把跨部门的需求都放进了91平台的任务视图，最明显的感受是信息不用再靠群里反复确认，新成员上手也快。</p>
+            </li>
+            <li class="comment-item">
+              <div class="comment-head"><span class="avatar" aria-hidden="true">周</span><span>周女士 · 数据分析</span></div>
+              <p>指标口径说明这个细节很实用，终于不用每次都解释同一张图表的统计范围。</p>
+            </li>
+            <li class="comment-item">
+              <div class="comment-head"><span class="avatar" aria-hidden="true">陈</span><span>陈同学 · 个人用户</span></div>
+              <p>个人资料库的标签整理功能帮我重新梳理了笔记，检索效率提升明显。</p>
+            </li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>使用建议：从一个小场景开始</h3>
+          <p>如果你刚接触91平台，可以先选一个高频且边界清晰的场景，例如周会前的进度汇总，或是一个固定流程的资料归档。让成员在低压力环境中熟悉平台的操作方式，再逐步扩展到更复杂的协作流程。</p>
+          <p>管理者需要关注的是信息是否在正确的位置沉淀下来，而不是成员是否频繁点击。平台提供的数据视图只是辅助，真正的协作质量来自明确的责任划分与顺畅的沟通习惯。</p>
+          <p>当团队开始主动在平台内补充说明、标注阻塞与复盘结论时，说明它已经融入了日常。这也是91平台最希望看到的使用状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于91平台的常见疑问</h2>
+        <p class="lead">以下问题来自用户咨询与使用反馈，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91平台适合什么规模的团队使用？</button>
+          <div class="faq-a"><p>91平台提供从个人空间到多部门协作的连续能力，小团队可以直接使用标准模板快速开始，规模扩大后可逐步启用权限分级与审计能力，不需要整体迁移。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">平台的数据安全如何保障？</button>
+          <div class="faq-a"><p>91平台通过分层账号权限、关键操作审计与定期备份机制保障数据安全，同时对敏感内容提供提示与访问限制，帮助团队在协作与信息边界之间取得平衡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否可以把91平台接入已有系统？</button>
+          <div class="faq-a"><p>可以。91平台提供标准接口与回调机制，常见的账号同步、数据导入与消息通知场景都有对应方案，可按需逐步对接，避免一次性改造带来的风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">个人用户可以免费体验吗？</button>
+          <div class="faq-a"><p>个人用户可以创建个人空间，体验任务记录、收藏整理与成长记录等基础能力。随着使用深度增加，可选择启用更多会员权益。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">迁移旧资料是否麻烦？</button>
+          <div class="faq-a"><p>91平台支持常见格式的批量导入，导入后可利用标签与搜索快速整理。对于结构较复杂的资料，建议先分批导入并核对字段，再统一归档。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <h2>与91平台一起，把协作变得更清晰</h2>
+        <p>无论你正在为团队挑选协作平台，还是希望把现有流程整理得更顺畅，都可以联系我们获取使用建议。我们会根据你的场景给出务实的配置思路，而不是堆叠功能清单。</p>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="joinBtn">获取使用建议</button>
+          <a class="btn btn-outline-light" href="#services">再次了解核心服务</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>91平台</h3>
+        <p>面向企业与个人的综合数字服务平台，围绕协作、数据、成长与安全，提供稳定可持续的使用体验。</p>
+      </div>
+      <div>
+        <h3>平台导航</h3>
+        <ul class="footer-list">
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#services">核心服务</a></li>
+          <li><a href="#solutions">场景方案</a></li>
+          <li><a href="#news">平台动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul class="footer-list">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#engagement">读者互动</a></li>
+          <li><a href="#contact">联系咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul class="footer-list">
+          <li>服务时间：工作日 9:00–18:00</li>
+          <li>支持多端同步访问</li>
+          <li>提供标准使用文档</li>
+          <li>持续迭代与状态公告</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91平台 · 综合数字服务平台</span>
+      <nav class="footer-nav-inline" aria-label="页脚导航">
+        <a href="#overview">关于91平台</a>
+        <a href="#services">服务能力</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">获取使用建议</h3>
+    <p id="modalBody">感谢关注91平台。你可以先梳理当前团队的高频协作场景与主要痛点，我们的使用建议将围绕这些具体问题展开。工作日 9:00–18:00 可通过平台内支持通道与我们取得联系。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91平台",
+  "alternateName": "91平台综合数字服务平台",
+  "url": "https://www.91platform.example/",
+  "logo": "https://www.91platform.example/logo.png",
+  "description": "91平台是面向企业与个人的综合数字服务平台，提供云协作、数据工具、会员成长与安全合规能力。",
+  "foundingDate": "2021",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户支持",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91平台",
+  "url": "https://www.91platform.example/",
+  "inLanguage": "zh-CN",
+  "description": "91平台官方品牌站，介绍核心服务、场景方案与平台动态。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91platform.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  if(navToggle && mainNav){
+    navToggle.addEventListener("click", function(){
+      var open = mainNav.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.textContent = open ? "关闭 ×" : "菜单 ☰";
+    });
+    mainNav.addEventListener("click", function(e){
+      if(e.target.tagName === "A" && mainNav.classList.contains("open")){
+        mainNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+        navToggle.textContent = "菜单 ☰";
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 方案筛选 + 搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
+  var solutionGrid = document.getElementById("solutionGrid");
+  var searchInput = document.getElementById("solutionSearch");
+  var emptyTip = document.getElementById("emptyTip");
+  var cards = Array.prototype.slice.call(solutionGrid ? solutionGrid.querySelectorAll(".product-card") : []);
+  var activeFilter = "all";
+
+  function applyFilter(){
+    var q = searchInput ? searchInput.value.trim().toLowerCase() : "";
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === "all") || (card.getAttribute("data-cat") === activeFilter);
+      var text = (card.textContent + " " + (card.getAttribute("data-keywords") || "")).toLowerCase();
+      var queryOk = !q || text.indexOf(q) !== -1;
+      var ok = catOk && queryOk;
+      card.style.display = ok ? "" : "none";
+      if(ok) visible++;
+    });
+    if(emptyTip) emptyTip.classList.toggle("show", visible === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      activeFilter = btn.getAttribute("data-filter") || "all";
+      filterBtns.forEach(function(b){ b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener("input", applyFilter);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById("likeBtn");
+  var likeCount = document.getElementById("likeCount");
+  var liked = false;
+  if(likeBtn && likeCount){
+    likeBtn.addEventListener("click", function(){
+      liked = !liked;
+      var base = 128;
+      likeCount.textContent = liked ? base + 1 : base;
+      likeBtn.classList.toggle("active", liked);
+      likeBtn.setAttribute("aria-pressed", liked ? "true" : "false");
+      showToast(liked ? "已记录你的认可" : "已取消认可");
+    });
+  }
+
+  /* 收藏 */
+  var saveBtn = document.getElementById("saveBtn");
+  var saved = false;
+  if(saveBtn){
+    saveBtn.addEventListener("click", function(){
+      saved = !saved;
+      saveBtn.classList.toggle("saved", saved);
+      saveBtn.setAttribute("aria-pressed", saved ? "true" : "false");
+      saveBtn.textContent = saved ? "★ 已收藏" : "☆ 收藏本文";
+      showToast(saved ? "已收藏，可在个人资料库查看" : "已取消收藏");
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById("copyBtn");
+  if(copyBtn){
+    copyBtn.addEventListener("click", function(){
+      var url = window.location.href;
+      function done(){ showToast("页面链接已复制"); }
+      function fallback(){
+        try{
+          var ta = document.createElement("textarea");
+          ta.value = url;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          done();
+        }catch(e){
+          showToast("复制失败，请手动复制地址栏链接");
+        }
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      }else{
+        fallback();
+      }
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById("shareBtn");
+  if(shareBtn){
+    shareBtn.addEventListener("click", function(){
+      showToast("可将本页链接分享给正在选型协作平台的同事");
+    });
+  }
+
+  /* 评论展开 */
+  var commentBtn = document.getElementById("commentBtn");
+  var commentBox = document.getElementById("commentBox");
+  if(commentBtn && commentBox){
+    commentBtn.addEventListener("click", function(){
+      var isHidden = commentBox.hasAttribute("hidden");
+      if(isHidden){
+        commentBox.removeAttribute("hidden");
+        commentBtn.setAttribute("aria-expanded","true");
+        commentBtn.classList.add("active");
+        commentBtn.textContent = "💬 收起讨论";
+      }else{
+        commentBox.setAttribute("hidden","");
+        commentBtn.setAttribute("aria-expanded","false");
+        commentBtn.classList.remove("active");
+        commentBtn.textContent = "💬 展开讨论";
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll(".faq-q"), function(q){
+    q.addEventListener("click", function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById("modalMask");
+  var modalClose = document.getElementById("modalClose");
+  var joinBtn = document.getElementById("joinBtn");
+  function openModal(){
+    if(!modalMask) return;
+    modalMask.classList.add("show");
+    if(modalClose) modalClose.focus();
+  }
+  function closeModal(){
+    if(!modalMask) return;
+    modalMask.classList.remove("show");
+  }
+  if(joinBtn) joinBtn.addEventListener("click", openModal);
+  if(modalClose) modalClose.addEventListener("click", closeModal);
+  if(modalMask){
+    modalMask.addEventListener("click", function(e){
+      if(e.target === modalMask) closeModal();
+    });
+  }
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  if(toTop){
+    window.addEventListener("scroll", function(){
+      toTop.classList.toggle("show", window.scrollY > 520);
+    }, {passive:true});
+    toTop.addEventListener("click", function(){
+      window.scrollTo({top:0, behavior:"smooth"});
+    });
+  }
+})();
+</script>
+</body>
+</html>
